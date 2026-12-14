@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Светлана Суровежко — проекты и контакты</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- Фон: волны-диагонали, делящие страницу на цветные зоны -->
+<div class="bg" aria-hidden="true">
+    <!-- Верхняя волна: слева выше, справа ниже (завалена налево) -->
+    <svg class="bg__wave bg__wave--top" viewBox="0 0 1440 320" preserveAspectRatio="none">
+        <path d="M0,320 C150,315 280,258 380,202 C510,132 630,209 760,217 C880,224 990,192 1090,158 C1220,118 1340,128 1440,143 L1440,0 L0,0 Z" fill="#1288C2"/>
+        <path d="M0,265 C150,260 280,203 380,147 C510,77 630,154 760,162 C880,169 990,137 1090,103 C1220,63 1340,73 1440,88 L1440,0 L0,0 Z" fill="#0A5C9E"/>
+        <path d="M0,215 C150,210 280,153 380,97 C510,27 630,104 760,112 C880,119 990,92 1090,58 C1220,18 1340,28 1440,43 L1440,0 L0,0 Z" fill="#044376"/>
+    </svg>
+    <!-- Нижняя волна: диагональное отражение — слева ниже, справа выше -->
+    <svg class="bg__wave bg__wave--bottom" viewBox="0 0 1440 320" preserveAspectRatio="none">
+        <path d="M0,110 C260,10 520,230 780,130 C1040,30 1240,190 1440,235 L1440,320 L0,320 Z" fill="#19B5E5"/>
+        <path d="M0,165 C260,70 520,285 780,185 C1040,85 1240,245 1440,290 L1440,320 L0,320 Z" fill="#2E8BE6" opacity="0.5"/>
+    </svg>
+</div>
+
+<main class="page">
+
+    <!-- ===== Профиль ===== -->
+    <header class="profile">
+        <div class="avatar-ring">
+            <div class="avatar">
+                <img src="src/ava.jpg" alt="Светлана Суровежко">
+            </div>
+        </div>
+        <h1 class="profile__name">Светлана Суровежко</h1>
+        <p class="profile__bio">Основной канал связи - профиль Телеграм, пишите мне туда.</p>
+    </header>
+
+    <!-- ===== Мои продукты / услуги ===== -->
+    <section class="section">
+        <h2 class="section__title"><span>Мои продукты и услуги</span></h2>
+
+        <div class="links">
+            <div class="card card--expandable" target="_blank" rel="noopener">
+                <span class="card__row">
+                    <span class="card__label">ОБО МНЕ</span>
+                    <span class="spoiler" onclick="toggleSpoiler(event, this)">
+                        <svg class="spoiler__chevron" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 9 l7 7 7-7"/></svg>
+                        Подробнее
+                    </span>
+                    <a class="tile" target="_blank" rel="noopener" href="https://google.com" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12 h15"/><path d="M13 6 l6 6 -6 6"/></svg></a>
+                </span>
+                <span class="card__desc">Предприниматель. Денежный психолог.<br>
+                    Автор трансформационных игр:<br><br>
+                    📎«Твою ж мать!!!»<br>
+                    📎«Бизнес как сказка»<br>
+                    📎«Все мужики ко...»<br><br>
+                    Полезна в трансформации бессознательных сценариев, которые управляют жизнью: в деньгах, в отношениях и в выборе себя.<br><br>
+                    Работаю с мышлением и состоянием — показываю, как они помогают экспертам увеличивать доход, уверенно предлагать и продавать свои услуги.
+                    <img class="card__image" src="src/01.jpg" alt="ОБО МНЕ" loading="lazy">
+                </span>
+            </div>
+
+            <div class="card card--expandable" target="_blank" rel="noopener">
+                <span class="card__row">
+                    <span class="card__label">Консультация</span>
+                    <span class="spoiler" onclick="toggleSpoiler(event, this)">
+                        <svg class="spoiler__chevron" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 9 l7 7 7-7"/></svg>
+                        Подробнее
+                    </span>
+                    <a class="tile" target="_blank" rel="noopener" href="https://google.com" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12 h15"/><path d="M13 6 l6 6 -6 6"/></svg></a>
+                </span>
+                <span class="card__desc">Индивидуальная консультация для родителей: обсудим ваши вопросы о поведении и развитии ребёнка, разберём сложную ситуацию и составим понятный план действий. Встречаемся очно в семейном центре, продолжительность — около часа. После консультации остаётся письменное резюме с рекомендациями, а при необходимости подберём формат дальнейшей работы.
+                    <img class="card__image" src="src/02.jpg" alt="Консультация" loading="lazy">
+                </span>
+            </div>
+
+            <div class="card card--expandable" target="_blank" rel="noopener">
+                <span class="card__row">
+                    <span class="card__label">Курс</span>
+                    <span class="spoiler" onclick="toggleSpoiler(event, this)">
+                        <svg class="spoiler__chevron" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 9 l7 7 7-7"/></svg>
+                        Подробнее
+                    </span>
+                    <a class="tile" target="_blank" rel="noopener" href="https://google.com" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12 h15"/><path d="M13 6 l6 6 -6 6"/></svg></a>
+                </span>
+                <span class="card__desc">Регулярный курс развивающих занятий в мини-группах: играем, двигаемся, тренируем внимание и речь. Программа рассчитана на несколько месяцев, занятия проходят в центре офлайн. Группы небольшие, поэтому каждому ребёнку хватает внимания, а родители получают обратную связь после каждого встречи.
+                    <span class="card__video">
+                        <iframe src="https://www.youtube.com/embed/mQoCMIh5I2M?playsinline=1" title="Видео о курсе" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                        <!-- Заглушка для PDF: видна только при сохранении -->
+                        <span class="video-pdf-note">Посмотреть видео можно по кнопке</span>
+                        <a class="video-pdf-btn" href="https://youtu.be/mQoCMIh5I2M" target="_blank" rel="noopener">Смотреть видео</a>
+                    </span>
+                </span>
+            </div>
+
+            <div class="card card--expandable" target="_blank" rel="noopener">
+                <span class="card__row">
+                    <span class="card__label">Мини-курс</span>
+                    <span class="spoiler" onclick="toggleSpoiler(event, this)">
+                        <svg class="spoiler__chevron" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 9 l7 7 7-7"/></svg>
+                        Подробнее
+                    </span>
+                    <a class="tile" target="_blank" rel="noopener" href="https://google.com" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12 h15"/><path d="M13 6 l6 6 -6 6"/></svg></a>
+                </span>
+                <span class="card__desc">Короткий тематический мини-курс для родителей: несколько встреч, на которых разбираем одну конкретную тему — например, детские истерики, адаптацию к школе или подготовку руки к письму. Максимум практики, минимум теории: уходите с готовыми приёмами, которые можно применять уже в тот же вечер.</span>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- ===== Семейный центр ===== -->
+    <section class="section">
+        <h2 class="section__title"><span>Семейный центр</span></h2>
+
+        <div class="links">
+            <div class="card card--expandable" target="_blank" rel="noopener">
+                <span class="card__row">
+                    <span class="chip chip--tg">TG</span>
+                    <span class="card__label">Канал</span>
+                    <span class="spoiler" onclick="toggleSpoiler(event, this)">
+                        <svg class="spoiler__chevron" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 9 l7 7 7-7"/></svg>
+                        Подробнее
+                    </span>
+                    <a class="tile" target="_blank" rel="noopener" href="https://t.me/stickers" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12 h15"/><path d="M13 6 l6 6 -6 6"/></svg></a>
+                </span>
+                <span class="card__desc">Наш канал — это новости о жизни центра: анонсы встреч, мастер-классов и праздников, полезные материалы для родителей, видеоотчёты с мероприятий и тёплые истории наших семей. Мы рассказываем, как проходят занятия, знакомим с педагогами и специалистами, делимся идеями для совместного досуга с детьми выходного дня. Подписывайтесь, чтобы ничего не пропустить: новые посты выходят регулярно, а вопросы в комментариях мы всегда читаем и охотно отвечаем каждому. Присоединяйтесь к нашей большой дружной семье — будет интересно, полезно и по-домашнему тепло!</span>
+            </div>
+
+            <div class="card card--expandable" target="_blank" rel="noopener">
+                <span class="card__row">
+                    <span class="chip chip--tg">TG</span>
+                    <span class="card__label">Чат</span>
+                    <span class="spoiler" onclick="toggleSpoiler(event, this)">
+                        <svg class="spoiler__chevron" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 9 l7 7 7-7"/></svg>
+                        Подробнее
+                    </span>
+                    <a class="tile" target="_blank" rel="noopener" href="https://t.me/stickers" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12 h15"/><path d="M13 6 l6 6 -6 6"/></svg></a>
+                </span>
+                <span class="card__desc">Тёплый чат для родителей: здесь мы обсуждаем занятия, делимся находками, советуемся и просто поддерживаем друг друга. У нас принято уважительное общение без осуждения.</span>
+            </div>
+
+            <div class="card card--expandable" target="_blank" rel="noopener">
+                <span class="card__row">
+                    <span class="chip chip--vk">VK</span>
+                    <span class="card__label">Группа Вк</span>
+                    <span class="spoiler" onclick="toggleSpoiler(event, this)">
+                        <svg class="spoiler__chevron" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 9 l7 7 7-7"/></svg>
+                        Подробнее
+                    </span>
+                    <a class="tile" target="_blank" rel="noopener" href="https://vk.ru/ozon" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12 h15"/><path d="M13 6 l6 6 -6 6"/></svg></a>
+                </span>
+                <span class="card__desc">Официальная группа семейного центра Вконтакте: расписание занятий, фотографии с прошедших событий и ответы на сообщения сообщества. В группе удобно участвовать в обсуждениях, голосованиях и записываться на мероприятия.</span>
+            </div>
+
+            <div class="card" target="_blank" rel="noopener">
+                <span class="card__row">
+                    <span class="chip chip--ig">IG</span>
+                    <span class="card__label">Инстаграм</span>
+                    <a class="tile" target="_blank" rel="noopener" href="https://instagram.com" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12 h15"/><path d="M13 6 l6 6 -6 6"/></svg></a>
+                </span>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- ===== Личные аккаунты ===== -->
+    <section class="section">
+        <h2 class="section__title"><span>Личные аккаунты</span></h2>
+
+        <h3 class="group__title">Телеграм</h3>
+        <div class="links links--compact">
+            <div class="card card--small" target="_blank" rel="noopener">
+                <span class="card__row">
+                    <span class="chip chip--tg">TG</span>
+                    <span class="card__label">Профиль</span>
+                    <a class="tile" target="_blank" rel="noopener" href="https://t.me/SvetlanaSurovezhko" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12 h15"/><path d="M13 6 l6 6 -6 6"/></svg></a>
+                </span>
+            </div>
+            <div class="card card--small card--expandable" target="_blank" rel="noopener">
+                <span class="card__row">
+                    <span class="chip chip--tg">TG</span>
+                    <span class="card__label">Канал</span>
+                    <span class="spoiler" onclick="toggleSpoiler(event, this)">
+                        <svg class="spoiler__chevron" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 9 l7 7 7-7"/></svg>
+                        Подробнее
+                    </span>
+                    <a class="tile" target="_blank" rel="noopener" href="https://t.me/SvetlanaSurovezhkoChannel" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12 h15"/><path d="M13 6 l6 6 -6 6"/></svg></a>
+                </span>
+                <span class="card__desc">«ВСЕ ДЕНЬГИ В ГОЛОВЕ» — канал о том, как мышление влияет на твой выбор, принятие решений и доход.</span>
+            </div>
+        </div>
+
+        <h3 class="group__title">Вконтакте</h3>
+        <div class="links links--compact">
+            <div class="card card--small card--expandable" target="_blank" rel="noopener">
+                <span class="card__row">
+                    <span class="chip chip--vk">VK</span>
+                    <span class="card__label">Профиль</span>
+                    <span class="spoiler" onclick="toggleSpoiler(event, this)">
+                        <svg class="spoiler__chevron" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 9 l7 7 7-7"/></svg>
+                        Подробнее
+                    </span>
+                    <a class="tile" target="_blank" rel="noopener" href="https://vk.ru/ozon" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12 h15"/><path d="M13 6 l6 6 -6 6"/></svg></a>
+                </span>
+                <span class="card__desc">Моя личная страница Вконтакте: пишите в сообщения, если удобнее эта соцсеть. Отвечаю обычно в течение дня.</span>
+            </div>
+            <div class="card card--small" target="_blank" rel="noopener">
+                <span class="card__row">
+                    <span class="chip chip--vk">VK</span>
+                    <span class="card__label">Группа</span>
+                    <a class="tile" target="_blank" rel="noopener" href="https://vk.ru/ozon" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12 h15"/><path d="M13 6 l6 6 -6 6"/></svg></a>
+                </span>
+            </div>
+        </div>
+
+        <h3 class="group__title">Инстаграм</h3>
+        <div class="links links--compact">
+            <div class="card card--small" target="_blank" rel="noopener">
+                <span class="card__row">
+                    <span class="chip chip--ig">IG</span>
+                    <span class="card__label">Профиль</span>
+                    <a class="tile" target="_blank" rel="noopener" href="https://instagram.com" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12 h15"/><path d="M13 6 l6 6 -6 6"/></svg></a>
+                </span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== Контакты ===== -->
+    <section class="section">
+        <h2 class="section__title"><span>Контакты</span></h2>
+
+        <h3 class="group__title">Телефоны</h3>
+        <div class="links links--compact">
+            <div class="card card--small">
+                <span class="card__row">
+                    <span class="card__label">Телефон центра</span>
+                    <span class="card__url">+7 999 999-99-99</span>
+                    <a class="tile" target="_blank" rel="noopener" href="tel:+79999999999" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12 h15"/><path d="M13 6 l6 6 -6 6"/></svg></a>
+                </span>
+            </div>
+            <div class="card card--small">
+                <span class="card__row">
+                    <span class="card__label">Телефон личный</span>
+                    <span class="card__url">+7 000 000-00-00</span>
+                    <a class="tile" target="_blank" rel="noopener" href="tel:+70000000000" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12 h15"/><path d="M13 6 l6 6 -6 6"/></svg></a>
+                </span>
+            </div>
+        </div>
+
+        <h3 class="group__title">Почта</h3>
+        <div class="links links--compact">
+            <div class="card card--small">
+                <span class="card__row">
+                    <span class="card__label">Емейл центра</span>
+                    <span class="card__url">center@mail.ru</span>
+                    <a class="tile" target="_blank" rel="noopener" href="mailto:center@mail.ru" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12 h15"/><path d="M13 6 l6 6 -6 6"/></svg></a>
+                </span>
+            </div>
+            <div class="card card--small">
+                <span class="card__row">
+                    <span class="card__label">Емейл личный</span>
+                    <span class="card__url">mail@mail.ru</span>
+                    <a class="tile" target="_blank" rel="noopener" href="mailto:mail@mail.ru" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12 h15"/><path d="M13 6 l6 6 -6 6"/></svg></a>
+                </span>
+            </div>
+        </div>
+    </section>
+
+    <button class="pdf-btn" type="button" onclick="buildPdf()">Сохранить визитку как документ PDF</button>
+
+    <!-- Блок "актуальные данные" — виден только в PDF -->
+    <div class="pdf-site-note">
+        Данные этой визитки могли устареть.<br>
+        Актуальные данные на моём сайте:<br>
+        <a class="pdf-site-link" href="/">адрес сайта</a>
+    </div>
+
+    <footer class="footer">© 2026 Светлана Суровежко</footer>
+
+</main>
+
+<script>
+    /* Спойлер «Подробнее»: раскрывает/скрывает описание в карточке */
+    function toggleSpoiler(event, el) {
+        event.preventDefault();
+        event.stopPropagation();
+        el.closest('.card').classList.toggle('open');
+    }
+
+    /* Клик по названию или иконке-чипу тоже раскрывает спойлер (если он есть) */
+    document.querySelectorAll('.card .card__label, .card .chip').forEach(function(el) {
+        el.addEventListener('click', function(event) {
+            var card = el.closest('.card');
+            if (!card.classList.contains('card--expandable')) return;
+            event.preventDefault();
+            event.stopPropagation();
+            card.classList.toggle('open');
+        });
+    });
+
+    function buildPdf() {
+        var btn = document.querySelector('.pdf-btn');
+        var oldLabel = btn.textContent;
+        btn.textContent = 'Готовим PDF...';
+        btn.disabled = true;
+
+        var openedBefore = new Set();
+        document.querySelectorAll('.card.open').forEach(function(c) { openedBefore.add(c); });
+        document.querySelectorAll('.card').forEach(function(c) { c.classList.add('open'); });
+        document.body.classList.add('pdf-capture');
+
+        var siteUrl = window.location.origin + window.location.pathname;
+        var siteLink = document.querySelector('.pdf-site-link');
+        siteLink.href = siteUrl;
+        siteLink.textContent = siteUrl;
+
+        window.scrollTo(0, 0);
+
+        function capture() {
+            return html2canvas(document.body, {
+                scale: 2,
+                useCORS: true,
+                backgroundColor: '#E4F2FD',
+                windowWidth: 520
+            }).then(function(canvas) {
+                var ctx = canvas.getContext('2d');
+                var d = ctx.getImageData(0, 0, canvas.width, canvas.height).data;
+                var sum = 0, n = 0;
+                for (var i = 0; i < d.length; i += 4 * 997) { sum += (d[i] + d[i+1] + d[i+2]) / 3; n++; }
+                if (sum / n < 40 && buildPdf._tries < 2) {
+                    buildPdf._tries++;
+                    return capture();
+                }
+                buildPdf._tries = 0;
+                return canvas;
+            });
+        }
+        buildPdf._tries = 0;
+
+        capture().then(function(canvas) {
+            var mmW = document.body.getBoundingClientRect().width * 25.4 / 96;
+            var mmH = canvas.height * mmW / canvas.width;
+            var doc = new jspdf.jsPDF({ unit: 'mm', format: [mmW, mmH], orientation: 'portrait' });
+            doc.addImage(canvas.toDataURL('image/jpeg', 0.92), 'JPEG', 0, 0, mmW, mmH);
+
+            var bodyRect = document.body.getBoundingClientRect();
+            var mmPerPx = mmW / bodyRect.width;
+            document.querySelectorAll('a.tile, a.video-pdf-btn, .pdf-site-link').forEach(function(a) {
+                var r = a.getBoundingClientRect();
+                var x = (r.left - bodyRect.left) * mmPerPx;
+                var y = (r.top + window.scrollY) * mmPerPx;
+                doc.link(x, y, r.width * mmPerPx, r.height * mmPerPx, { url: a.href });
+            });
+
+            document.body.classList.remove('pdf-capture');
+
+            document.querySelectorAll('.card.open').forEach(function(c) {
+                if (!openedBefore.has(c)) c.classList.remove('open');
+            });
+
+            doc.save(document.querySelector('.profile__name').textContent.trim() + ' - визитка.pdf');
+
+            btn.textContent = oldLabel;
+            btn.disabled = false;
+        }).catch(function(err) {
+            document.body.classList.remove('pdf-capture');
+            btn.textContent = oldLabel;
+            btn.disabled = false;
+            alert('Не удалось создать PDF: ' + err);
+        });
+    }
+
+    document.querySelectorAll('a.tile').forEach(function(a) {
+        a.addEventListener('click', function(event) {
+            event.preventDefault();
+            var url = a.getAttribute('href');
+            if (url.indexOf('tg://') === 0) {
+                window.location.href = url;
+            } else {
+                var win = window.open(url, '_blank');
+            }
+        });
+    });
+
+    (function() {
+        var f = document.querySelector('.card__video iframe');
+        var b = document.querySelector('.video-pdf-btn');
+        if (f && b) {
+            var m = f.getAttribute('src').match(/embed\/([\w-]+)/);
+            if (m) b.setAttribute('href', 'https://youtu.be/' + m[1]);
+        }
+    })();
+
+    (function() {
+        var isMobile = window.matchMedia('(pointer: coarse)').matches ||
+                       /Android|iPhone|iPad|Mobile/i.test(navigator.userAgent);
+        if (isMobile) return;
+        document.querySelectorAll('a.tile[href*="t.me"]').forEach(function(a) {
+            var m = a.getAttribute('href').match(/t\.me\/([^/?]+)$/);
+            if (m) a.setAttribute('href', 'tg://resolve?domain=' + m[1]);
+        });
+    })();
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+</body>
+</html>
