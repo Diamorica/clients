@@ -383,11 +383,34 @@
 </main>
 
 <script>
-    /* Спойлер «Подробнее»: раскрывает/скрывает описание в карточке */
+    /* Спойлер «Подробнее»: плавно открывает под точную высоту и закрывает без прыжков */
+    function toggleCardItem(card) {
+        var desc = card.querySelector('.card__desc');
+        if (card.classList.contains('open')) {
+            // Фиксируем текущую реальную высоту и плавно сворачиваем в 0
+            desc.style.maxHeight = desc.scrollHeight + 'px';
+            requestAnimationFrame(function() {
+                requestAnimationFrame(function() {
+                    card.classList.remove('open');
+                    desc.style.maxHeight = '0px';
+                });
+            });
+        } else {
+            card.classList.add('open');
+            desc.style.maxHeight = desc.scrollHeight + 'px';
+            // После завершения анимации снимаем ограничение, чтобы не обрезалось при повороте экрана
+            setTimeout(function() {
+                if (card.classList.contains('open')) {
+                    desc.style.maxHeight = 'none';
+                }
+            }, 340);
+        }
+    }
+
     function toggleSpoiler(event, el) {
         event.preventDefault();
         event.stopPropagation();
-        el.closest('.card').classList.toggle('open');
+        toggleCardItem(el.closest('.card'));
     }
 
     /* Клик по названию или иконке-чипу тоже раскрывает спойлер (если он есть) */
@@ -397,9 +420,11 @@
             if (!card.classList.contains('card--expandable')) return;
             event.preventDefault();
             event.stopPropagation();
-            card.classList.toggle('open');
+            toggleCardItem(card);
         });
     });
+
+
 
     function buildPdf() {
         var btn = document.querySelector('.pdf-btn');

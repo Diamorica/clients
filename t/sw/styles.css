@@ -319,6 +319,10 @@ body {
 .chip--ig { background: linear-gradient(135deg, #0A5C9E 0%, #7FE0FF 120%); }
 
 /* ===== Спойлер «Подробнее» ===== */
+.card {
+    overflow-anchor: none;
+}
+
 .card--expandable {
     flex-direction: column;
     align-items: stretch;
@@ -367,21 +371,32 @@ body {
 }
 
 .card__desc {
+    display: block;
     max-height: 0;
     overflow: hidden;
     font-size: 16px;
     line-height: 1.55;
     color: var(--text-muted);
     text-align: left;
-    transition: max-height 300ms cubic-bezier(0.32, 0.72, 0, 1),
-                margin-top 300ms cubic-bezier(0.32, 0.72, 0, 1);
+    transition: max-height 320ms ease,
+                margin-top 320ms ease,
+                padding-top 320ms ease;
 }
 
 .card.open .card__desc {
-    max-height: 3000px;
     margin-top: 12px;
     padding-top: 12px;
     border-top: 1px solid rgba(0, 47, 85, 0.10);
+}
+
+.card:not(.open):active {
+    transform: scale(0.98);
+    transition-duration: 90ms;
+    background: rgba(255, 255, 255, 0.82);
+}
+
+.card.open:active {
+    transform: none;
 }
 
 /* ===== Видео YouTube внутри описания ===== */
