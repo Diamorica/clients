@@ -3,11 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Светлана Суровежко — проекты и контакты</title>
+    <title>Имя Фамилия — проекты и контакты</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="styles.css?v=20261219-22">
+<link rel="stylesheet" href="color-panel.css?v=20261219-22">
 </head>
 <body>
 
@@ -15,14 +16,14 @@
 <div class="bg" aria-hidden="true">
     <!-- Верхняя волна: слева выше, справа ниже (завалена налево) -->
     <svg class="bg__wave bg__wave--top" viewBox="0 0 1440 320" preserveAspectRatio="none">
-        <path d="M0,320 C150,315 280,258 380,202 C510,132 630,209 760,217 C880,224 990,192 1090,158 C1220,118 1340,128 1440,143 L1440,0 L0,0 Z" fill="#1288C2"/>
-        <path d="M0,265 C150,260 280,203 380,147 C510,77 630,154 760,162 C880,169 990,137 1090,103 C1220,63 1340,73 1440,88 L1440,0 L0,0 Z" fill="#0A5C9E"/>
-        <path d="M0,215 C150,210 280,153 380,97 C510,27 630,104 760,112 C880,119 990,92 1090,58 C1220,18 1340,28 1440,43 L1440,0 L0,0 Z" fill="#044376"/>
+        <path d="M0,320 C150,315 280,258 380,202 C510,132 630,209 760,217 C880,224 990,192 1090,158 C1220,118 1340,128 1440,143 L1440,0 L0,0 Z"/>
+        <path d="M0,265 C150,260 280,203 380,147 C510,77 630,154 760,162 C880,169 990,137 1090,103 C1220,63 1340,73 1440,88 L1440,0 L0,0 Z"/>
+        <path d="M0,215 C150,210 280,153 380,97 C510,27 630,104 760,112 C880,119 990,92 1090,58 C1220,18 1340,28 1440,43 L1440,0 L0,0 Z"/>
     </svg>
     <!-- Нижняя волна: диагональное отражение — слева ниже, справа выше -->
     <svg class="bg__wave bg__wave--bottom" viewBox="0 0 1440 320" preserveAspectRatio="none">
-        <path d="M0,110 C260,10 520,230 780,130 C1040,30 1240,190 1440,235 L1440,320 L0,320 Z" fill="#19B5E5"/>
-        <path d="M0,165 C260,70 520,285 780,185 C1040,85 1240,245 1440,290 L1440,320 L0,320 Z" fill="#2E8BE6" opacity="0.5"/>
+        <path d="M0,110 C260,10 520,230 780,130 C1040,30 1240,190 1440,235 L1440,320 L0,320 Z"/>
+        <path d="M0,165 C260,70 520,285 780,185 C1040,85 1240,245 1440,290 L1440,320 L0,320 Z" opacity="0.5"/>
     </svg>
 </div>
 
@@ -32,17 +33,15 @@
     <header class="profile">
         <div class="avatar-ring">
             <div class="avatar">
-                <img src="src/ava.jpg" alt="Светлана Суровежко">
+                <img src="src/ava.jpg" alt="Имя Фамилия">
             </div>
         </div>
-        <h1 class="profile__name">Светлана Суровежко</h1>
-        <p class="profile__bio">Основной канал связи - профиль Телеграм, пишите мне туда.</p>
+        <h1 class="profile__name">Имя Фамилия</h1>
+        <p class="profile__bio">Основной канал связи — Телеграм: пишите туда, чтобы записаться на консультацию и задать вопросы.</p>
     </header>
 
-    <!-- ===== Мои продукты / услуги ===== -->
+    <!-- ===== Обо мне ===== -->
     <section class="section">
-        <h2 class="section__title"><span>Мои продукты и услуги</span></h2>
-
         <div class="links">
             <div class="card card--expandable" target="_blank" rel="noopener">
                 <span class="card__row">
@@ -53,20 +52,26 @@
                     </span>
                     <a class="tile" target="_blank" rel="noopener" href="https://google.com" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12 h15"/><path d="M13 6 l6 6 -6 6"/></svg></a>
                 </span>
-                <span class="card__desc">Предприниматель. Денежный психолог.<br>
-                    Автор трансформационных игр:<br><br>
-                    📎«Твою ж мать!!!»<br>
-                    📎«Бизнес как сказка»<br>
-                    📎«Все мужики ко...»<br><br>
-                    Полезна в трансформации бессознательных сценариев, которые управляют жизнью: в деньгах, в отношениях и в выборе себя.<br><br>
-                    Работаю с мышлением и состоянием — показываю, как они помогают экспертам увеличивать доход, уверенно предлагать и продавать свои услуги.
-                    <img class="card__image" src="src/01.jpg" alt="ОБО МНЕ" loading="lazy">
+                <span class="card__desc">
+                    <img class="card__image" src="src/01.jpg" alt="ОБО МНЕ" loading="lazy"><br><br>
+                    Психолог. Нейропсихолог.<br><br>
+                    Более 25 лет работаю с детьми и их родителями. Закончила психологический институт по специальности «Психология», прошла специализацию по нейропсихологии.<br><br>
+                    Уже 5 лет у меня есть собственный офлайн-центр, где мы занимаемся с детьми: проводим диагностику, индивидуальные и групповые занятия, консультации для родителей, курсы и сопровождение.<br><br>
+                    В работе опираюсь на нейропсихологический подход: смотрю, какие сильные стороны есть у ребёнка и что именно мешает ему учиться, концентрироваться, запоминать, писать или справляться с эмоциями. Помогаю детям бережно развивать нужные навыки, а родителям — понимать, как поддержать ребёнка дома.<br><br>
+                    Работаю с детьми дошкольного и младшего школьного возраста: провожу консультации, живые занятия по нейропсихологии, в том числе вместе с родителями, и индивидуальное сопровождение.
                 </span>
             </div>
+        </div>
+    </section>
 
+    <!-- ===== Мои продукты / услуги ===== -->
+    <section class="section">
+        <h2 class="section__title"><span>Все мои платные продукты и варианты работы со мной</span></h2>
+
+        <div class="links">
             <div class="card card--expandable" target="_blank" rel="noopener">
                 <span class="card__row">
-                    <span class="card__label">ИГРЫ</span>
+                    <span class="card__label">Консультация</span>
                     <span class="spoiler" onclick="toggleSpoiler(event, this)">
                         <svg class="spoiler__chevron" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 9 l7 7 7-7"/></svg>
                         Подробнее
@@ -74,43 +79,13 @@
                     <a class="tile" target="_blank" rel="noopener" href="https://t.me"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12 h15"/><path d="M13 6 l6 6 -6 6"/></svg></a>
                 </span>
                 <span class="card__desc">
-                    <img class="card__image" src="src/02.jpg" alt="ИГРЫ" loading="lazy"><br><br>
-                    В преддверии Нового года у меня для Вас <strong>особый подарок</strong> ✨✨✨✨✨✨✨<br><br>
-                    Вы уже чувствовали трансформации в моём поле — как легко меняется мышление, расширяется сознание и растёт доход.<br><br>
-                    А теперь — эксклюзивная возможность:<br><br>
-                    ❤️ <strong>3 ИНДИВИДУАЛЬНЫЕ ТРАНСФОРМАЦИОННЫЕ ИГРЫ со мной всего за 15 000 ₽</strong><br>
-                    <em>(вместо 22 500 ₽, обычная цена 7 500 ₽ за игру).</em><br><br>
-                    ❤️ <strong>КАК ЭТО РАБОТАЕТ?</strong><br><br>
-                    Вы выбираете сферу, в которой хотите прорыв:<br><br>
-                    🤍 <strong>Деньги</strong> – увеличение дохода, сохранение и приумножение капитала<br>
-                    🤍 <strong>Отношения</strong> – взаимодействие с партнёром через любовь к себе<br>
-                    🤍 <strong>Бизнес</strong> – переход на новый уровень, масштабирование, лидерство<br>
-                    🤍 <strong>Вера в себя</strong> – уверенность, внутренняя опора<br>
-                    🤍 <strong>Сексуальность</strong> – принятие себя, магнетизм, энергия притяжения<br><br>
-                    ❤️ Я подбираю для Вас <strong>3 самые мощные игры</strong>, которые дадут максимальный эффект под Ваш запрос.<br><br>
-                    <strong>ПРИМЕРЫ ИГР:</strong><br><br>
-                    ❤️ <strong>«Код публичности»</strong> – уверенность в проявленности<br>
-                    ❤️ <strong>«Денежная лига»</strong> – переход на новый уровень самоценности, денег, бизнеса<br>
-                    ❤️ <strong>«Эротический покер»</strong> – про раскрепощённость и магнетизм<br>
-                    ❤️ <strong>«100 свиданий»</strong> – об отношениях с партнером через любовь к себе<br>
-                    ❤️ <strong>«Почему женщина убивает в себе женщину»</strong> – про бережность и заботу о себе<br>
-                    ❤️ <strong>«Пробуждение Афродиты»</strong> – усиление потока энергии женственности и притягательности<br>
-                    ❤️ <strong>«Сексуальность – энергия жизни»</strong> – раскрытие и принятие своей силы через основной инстинкт<br>
-                    ❤️ <strong>«Богатство Рода»</strong> – доступ и активация родовых ресурсов<br>
-                    ❤️ <strong>«Бизнес как Сказка»</strong> – об активации креативного взгляда на свой бизнес<br>
-                    ❤️ <strong>«Территория Денег»</strong> – о расширении финансового потока<br>
-                    ❤️ <strong>«Территория Жизни»</strong> – о балансе и осознанности<br>
-                    ❤️ <strong>«Красный Шатер»</strong> – решение сакральных женских вопросов в поддерживающем пространстве.<br><br>
-                    ❤️ <strong>СТОИМОСТЬ И БОНУСЫ</strong><br>
-                    <strong>15 000 рублей</strong><br><br>
-                    ❤️ <strong>БОНУС:</strong><br>
-                    ❤️ <strong>Персональная 30-минутная консультация</strong> после всех игр – разберём ключевые инсайты и точки роста.<br><br>
-                    ⏳ <strong>ВАЖНО:</strong><br>
-                    ❤️ Сертификат действует <strong>до 31 декабря 2027 года</strong><br>
-                    ❤️ <strong>Только 5 пакетов!</strong><br><br>
-                    ❤️ <strong>Как получить?</strong><br>
-                    Напишите мне <a href="https://t.me" target="_blank" rel="noopener"><strong>@SvetlanaSurovezhko</strong></a>, и мы подберём идеальные игры под Ваш запрос!<br><br>
-                    ❤️ <strong>Ваш следующий уровень начинается здесь!</strong> ❤️
+                    <img class="card__image" src="src/02.jpg" alt="Консультация" loading="lazy"><br><br>
+                    <strong>КОНСУЛЬТАЦИЯ ПЕРЕД КУРСОМ</strong><br><br>
+                    Это первая встреча, на которой мы знакомимся и вместе понимаем, какой именно курс подойдёт вашему ребёнку.<br><br>
+                    Мы встретимся с вами на час, спокойно обсудим особенности и трудности ребёнка, ваши запросы и ожидания. Я расскажу, какие направления работы у нас есть, и предложу подходящий вариант — годовой или полугодовой курс, занятия по правописанию или математике, либо индивидуальное сопровождение.<br><br>
+                    После консультации вы уже будете понимать, с чего мы начнём, сколько времени может понадобиться и как будет выстроена наша дальнейшая работа.<br><br>
+                    <strong>Формат:</strong> встреча с родителями, 60 минут, офлайн в центре.<br><br>
+                    <strong>Записаться можно в личных сообщениях.</strong>
                 </span>
             </div>
 
@@ -125,85 +100,45 @@
                     <a class="tile" target="_blank" rel="noopener" href="https://t.me"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12 h15"/><path d="M13 6 l6 6 -6 6"/></svg></a>
                 </span>
                 <span class="card__desc">
-                    <strong>ОТ НАМЕРЕНИЯ К ДЕЙСТВИЮ</strong><br>
-                    Индивидуальная программа психологического сопровождения<br>
-                    <strong>12 встреч | 3 месяца | 3 блока</strong><br><br>
-
-                    <em>Для тех, кто знает, что делать, но почему-то не делает.</em><br><br>
-                    Хочешь увеличить доход, реализовать проект, изменить отношения или выйти на новый уровень жизни, но постоянно что-то тебя останавливает? Ты много знаешь, анализируешь, планируешь, обучаешься, но желаемые изменения так и не происходят.<br><br>
-                    <strong>Цель программы:</strong> выявить и проработать психологические механизмы, препятствующие реализации твоих намерений.<br><br>
-
-                    <strong>БЛОК 1. РАБОТА С СОСТОЯНИЕМ</strong><br>
-                    <em>Цели и задачи:</em><br>
-                    • Диагностировать актуальное эмоциональное состояние.<br>
-                    • Выявить источники эмоциональной перегрузки.<br>
-                    • Проработать накопленные разочарования и страхи.<br>
-                    • Высвободить ресурсы для изменений.<br>
-                    • Сформировать внутреннюю устойчивость.<br><br>
-
-                    <strong>БЛОК 2. РАБОТА С МЫШЛЕНИЕМ</strong><br>
-                    <em>Цели и задачи:</em><br>
-                    • Выявить ограничивающие убеждения и жизненные сценарии.<br>
-                    • Определить и проработать внутренние конфликты.<br>
-                    • Исследовать психологические функции бездействия.<br>
-                    • Укрепить самоценность и уверенность в себе.<br>
-                    • Сформировать новые стратегии мышления и поведения.<br><br>
-
-                    <strong>БЛОК 3. РАБОТА С МОТИВАЦИЕЙ И ДЕЙСТВИЯМИ</strong><br>
-                    <em>Цели и задачи:</em><br>
-                    • Определить индивидуальные источники мотивации.<br>
-                    • Выявить причины откладывания и прерывания деятельности.<br>
-                    • Проработать психологические препятствия к действию.<br>
-                    • Освоить инструменты запуска и поддержания деятельности.<br>
-                    • Сформировать персональную стратегию реализации намерений.<br><br>
-
-                    <strong>В РЕЗУЛЬТАТЕ ТЫ:</strong><br>
-                    ✔️ Разберёшься, что именно мешает тебе двигаться к желаемому.<br>
-                    ✔️ Высвободишь время и энергию для собственных целей.<br>
-                    ✔️ Освоишь инструменты управления своим эмоциональным состоянием.<br>
-                    ✔️ Выявишь и пересмотришь ограничивающие сценарии мышления и поведения.<br>
-                    ✔️ Определишь собственные механизмы мотивации.<br>
-                    ✔️ Научишься начинать, продолжать и завершать значимую деятельность.<br>
-                    ✔️ Перейдёшь от бесконечной подготовки к конкретным действиям.<br>
-                    ✔️ Сформируешь индивидуальную стратегию достижения желаемых результатов.<br><br>
-
-                    <strong>ФОРМАТ СОПРОВОЖДЕНИЯ:</strong><br>
-                    • 12 индивидуальных психологических встреч.<br>
-                    • 3 месяца совместной работы.<br>
-                    • Индивидуальные практики и задания.<br>
-                    • Письменное сопровождение в Telegram между встречами.<br>
-                    • Обратная связь и поддержка в процессе изменений.<br>
-                    • Отслеживание динамики и корректировка стратегии действий.<br>
-                    • Программа адаптируется под твой индивидуальный запрос.<br><br>
-
-                    <strong>СТОИМОСТЬ И УСЛОВИЯ:</strong><br>
-                    Полная стоимость программы — <s>150 000 ₽</s><br>
-                    <strong>Специальная стоимость лота — 96 000 ₽</strong><br>
-                    Возможна оплата по блокам: <strong>3 платежа по 32 000 ₽</strong><br>
-                    <strong>Выгода — 54 000 ₽</strong><br><br>
-
-                    🔥 <strong>Одно место на индивидуальное сопровождение.</strong><br><br>
-                    Новое состояние. Новое мышление.<br>
-                    Новые действия. Новые результаты.
+                    <strong>ИНДИВИДУАЛЬНОЕ СОПРОВОЖДЕНИЕ</strong><br>
+                    Занятия для вас и вашего ребёнка.<br><br>
+                    Мы будем заниматься втроём: Вы, ваш ребёнок и я. Такой формат помогает не только поддержать ребёнка, но и лучше понять, как помогать ему дома, реагировать на трудные моменты и закреплять изменения в повседневной жизни.<br><br>
+                    <strong>Что входит в сопровождение:</strong><br>
+                    • индивидуальные встречи с ребёнком;<br>
+                    • совместные занятия с вами и ребёнком;<br>
+                    • разбор ситуаций, которые важны именно для вашей семьи;<br>
+                    • поддержка между встречами и обратная связь;<br>
+                    • подбор упражнений и рекомендаций, которые можно применять дома.<br><br>
+                    <strong>Кому подойдёт:</strong><br>
+                    Если ребёнку нужен более бережный и внимательный темп, если важно глубже разобраться в его поведении и состоянии или если вы хотите быть активным участником изменений.<br><br>
+                    Занятия проходят офлайн в центре. Количество и продолжительность встреч обсудим на первой консультации.
                 </span>
             </div>
 
             <!-- Карточка 4: Курс -->
             <div class="card card--expandable" target="_blank" rel="noopener">
                 <span class="card__row">
-                    <span class="card__label">Курс</span>
+                    <span class="card__label">Курсы</span>
                     <span class="spoiler" onclick="toggleSpoiler(event, this)">
                         <svg class="spoiler__chevron" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 9 l7 7 7-7"/></svg>
                         Подробнее
                     </span>
                     <a class="tile" target="_blank" rel="noopener" href="https://google.com"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12 h15"/><path d="M13 6 l6 6 -6 6"/></svg></a>
                 </span>
-                <span class="card__desc">Регулярный курс развивающих занятий в мини-группах: играем, двигаемся, тренируем внимание и речь. Программа рассчитана на несколько месяцев, занятия проходят в центре офлайн. Группы небольшие, поэтому каждому ребёнку хватает внимания, а родители получают обратную связь после каждого встречи.
+                <span class="card__desc">
+                    <strong>КУРСЫ ДЛЯ ДЕТЕЙ</strong><br><br>
+                    У нас есть несколько вариантов занятий — можно выбрать тот, который подходит вашему ребёнку по возрасту, запросу и количеству времени.<br><br>
+                    🎓 <strong>Годовой курс</strong> — большая и последовательная работа в течение учебного года: развиваем внимание, память, речь, мышление и учимся учиться. Подойдёт, если нужен основательный и спокойный результат.<br><br>
+                    📚 <strong>Полугодовой курс</strong> — более короткий интенсивный формат. Хорошо подходит, если хочется подтянуть конкретные навыки или подготовить ребёнка к следующему этапу обучения.<br><br>
+                    ✏️ <strong>Курс по правописанию (2 месяца)</strong> — для учеников 1–4 классов: разбираемся с правилами, учимся замечать ошибки и писать грамотнее.<br><br>
+                    🔢 <strong>Курс по математике (2 месяца)</strong> — для учеников 1–4 классов: счёт, логика, понимание условий задач и уверенность на уроках.<br><br>
+                    Занятия проходят небольшими группами, офлайн в нашем центре. А если сомневаетесь, какой курс выбрать, приходите на консультацию — вместе подберём подходящий вариант.<br><br>
+                    <strong>Вперёд, к знаниям без лишнего стресса!</strong>
                     <span class="card__video">
-                        <iframe src="https://youtube.com" title="Видео о курсе" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                        <iframe src="https://www.youtube.com/embed/s7k6JcZiz28" title="Видео о курсах" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
                         <!-- Заглушка для PDF: видна только при сохранении -->
                         <span class="video-pdf-note">Посмотреть видео можно по кнопке</span>
-                        <a class="video-pdf-btn" href="https://youtu.be" target="_blank" rel="noopener">Смотреть видео</a>
+                        <a class="video-pdf-btn" href="https://youtu.be/s7k6JcZiz28" target="_blank" rel="noopener">Смотреть видео</a>
                     </span>
                 </span>
             </div>
@@ -276,20 +211,15 @@
                 <span class="card__row">
                     <span class="chip chip--tg">TG</span>
                     <span class="card__label">Профиль</span>
-                    <a class="tile" target="_blank" rel="noopener" href="https://t.me/SvetlanaSurovezhko" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12 h15"/><path d="M13 6 l6 6 -6 6"/></svg></a>
+                    <a class="tile" target="_blank" rel="noopener" href="https://t.me" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12 h15"/><path d="M13 6 l6 6 -6 6"/></svg></a>
                 </span>
             </div>
-            <div class="card card--small card--expandable" target="_blank" rel="noopener">
+            <div class="card card--small" target="_blank" rel="noopener">
                 <span class="card__row">
                     <span class="chip chip--tg">TG</span>
                     <span class="card__label">Канал</span>
-                    <span class="spoiler" onclick="toggleSpoiler(event, this)">
-                        <svg class="spoiler__chevron" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 9 l7 7 7-7"/></svg>
-                        Подробнее
-                    </span>
-                    <a class="tile" target="_blank" rel="noopener" href="https://t.me/SvetlanaSurovezhkoChannel" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12 h15"/><path d="M13 6 l6 6 -6 6"/></svg></a>
+                    <a class="tile" target="_blank" rel="noopener" href="https://t.me" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12 h15"/><path d="M13 6 l6 6 -6 6"/></svg></a>
                 </span>
-                <span class="card__desc">«ВСЕ ДЕНЬГИ В ГОЛОВЕ» — канал о том, как мышление влияет на твой выбор, принятие решений и доход.</span>
             </div>
         </div>
 
@@ -369,7 +299,7 @@
         </div>
     </section>
 
-    <button class="pdf-btn" type="button" onclick="buildPdf()">Сохранить визитку как документ PDF</button>
+    <button class="pdf-btn" type="button" onclick="buildPdf()">Сохранить как PDF-документ</button>
 
     <!-- Блок "актуальные данные" — виден только в PDF -->
     <div class="pdf-site-note">
@@ -378,7 +308,7 @@
         <a class="pdf-site-link" href="/">адрес сайта</a>
     </div>
 
-    <footer class="footer">© 2026 Светлана Суровежко</footer>
+    <footer class="footer">© 2026 Имя Фамилия</footer>
 
 </main>
 
@@ -426,6 +356,69 @@
 
 
 
+    /* Полоска после последнего слова названия раздела.
+       Позиционируем её через Range, чтобы на многострочных заголовках
+       она начиналась от последнего слова, а не от всего блока. */
+    function updateSectionTitleLines() {
+        var LINE_H = 5;
+        var GAP = 14;
+        var MIN_W = 24;
+
+        document.querySelectorAll('.section__title').forEach(function(title) {
+            var span = title.querySelector('span');
+            title.classList.remove('section__title--has-line');
+            if (!span) return;
+
+            var textNode = null;
+            for (var i = 0; i < span.childNodes.length; i++) {
+                var node = span.childNodes[i];
+                if (node.nodeType === 3 && node.textContent.trim()) {
+                    textNode = node;
+                    break;
+                }
+            }
+            if (!textNode) return;
+
+            var text = textNode.textContent;
+            var match = /(\S+)\s*$/.exec(text);
+            if (!match) return;
+
+            var range = document.createRange();
+            range.setStart(textNode, match.index);
+            range.setEnd(textNode, match.index + match[1].length);
+
+            var rects = range.getClientRects();
+            var wordRect = rects.length ? rects[rects.length - 1] : range.getBoundingClientRect();
+            if (!wordRect || wordRect.width === 0) return;
+
+            var titleRect = title.getBoundingClientRect();
+            var startX = wordRect.right + GAP;
+            var available = titleRect.right - startX;
+            if (available < MIN_W) return;
+
+            var centerY = wordRect.top + wordRect.height / 2 - titleRect.top;
+            title.style.setProperty('--line-left', (startX - titleRect.left) + 'px');
+            title.style.setProperty('--line-top', (centerY - LINE_H / 2) + 'px');
+            title.style.setProperty('--line-width', available + 'px');
+            title.classList.add('section__title--has-line');
+        });
+    }
+
+    updateSectionTitleLines();
+    window.addEventListener('resize', updateSectionTitleLines);
+    window.addEventListener('load', updateSectionTitleLines);
+    setTimeout(updateSectionTitleLines, 400);
+    if (document.fonts && document.fonts.ready) {
+        document.fonts.ready.then(updateSectionTitleLines);
+    }
+    if (typeof ResizeObserver !== 'undefined') {
+        var pageEl = document.querySelector('.page');
+        if (pageEl) {
+            new ResizeObserver(updateSectionTitleLines).observe(pageEl);
+        }
+    }
+
+
     function buildPdf() {
         var btn = document.querySelector('.pdf-btn');
         var oldLabel = btn.textContent;
@@ -436,6 +429,21 @@
         document.querySelectorAll('.card.open').forEach(function(c) { openedBefore.add(c); });
         document.querySelectorAll('.card').forEach(function(c) { c.classList.add('open'); });
         document.body.classList.add('pdf-capture');
+        updateSectionTitleLines();
+
+        // Убираем iframe с YouTube из DOM на время рендера PDF:
+        // кросс-доменный контент внутри него может «испортить» canvas.
+        var removedIframes = [];
+        document.querySelectorAll('iframe').forEach(function(frame) {
+            removedIframes.push({ frame: frame, parent: frame.parentNode, next: frame.nextSibling });
+            frame.parentNode.removeChild(frame);
+        });
+        function restoreIframes() {
+            removedIframes.forEach(function(item) {
+                if (item.parent) item.parent.insertBefore(item.frame, item.next);
+            });
+            removedIframes = [];
+        }
 
         var siteUrl = window.location.origin + window.location.pathname;
         var siteLink = document.querySelector('.pdf-site-link');
@@ -445,19 +453,28 @@
         window.scrollTo(0, 0);
 
         function capture() {
+            var pageBg = getComputedStyle(document.documentElement)
+                .getPropertyValue('--cp-bg').trim() || '#E3F2FD';
             return html2canvas(document.body, {
                 scale: 2,
                 useCORS: true,
-                backgroundColor: '#E4F2FD',
+                backgroundColor: pageBg,
                 windowWidth: 520
             }).then(function(canvas) {
                 var ctx = canvas.getContext('2d');
-                var d = ctx.getImageData(0, 0, canvas.width, canvas.height).data;
-                var sum = 0, n = 0;
-                for (var i = 0; i < d.length; i += 4 * 997) { sum += (d[i] + d[i+1] + d[i+2]) / 3; n++; }
-                if (sum / n < 40 && buildPdf._tries < 2) {
-                    buildPdf._tries++;
-                    return capture();
+                var d = null;
+                try {
+                    d = ctx.getImageData(0, 0, canvas.width, canvas.height).data;
+                } catch (e) {
+                    // Если canvas всё же оказался tainted, просто пропускаем проверку яркости
+                }
+                if (d) {
+                    var sum = 0, n = 0;
+                    for (var i = 0; i < d.length; i += 4 * 997) { sum += (d[i] + d[i+1] + d[i+2]) / 3; n++; }
+                    if (sum / n < 40 && buildPdf._tries < 2) {
+                        buildPdf._tries++;
+                        return capture();
+                    }
                 }
                 buildPdf._tries = 0;
                 return canvas;
@@ -468,7 +485,11 @@
         capture().then(function(canvas) {
             var mmW = document.body.getBoundingClientRect().width * 25.4 / 96;
             var mmH = canvas.height * mmW / canvas.width;
-            var doc = new jspdf.jsPDF({ unit: 'mm', format: [mmW, mmH], orientation: 'portrait' });
+            var JsPdfCtor = (window.jspdf && window.jspdf.jsPDF) || window.jsPDF;
+            if (!JsPdfCtor) {
+                throw new Error('Библиотека для PDF не загрузилась. Проверьте интернет-соединение и обновите страницу.');
+            }
+            var doc = new JsPdfCtor({ unit: 'mm', format: [mmW, mmH], orientation: 'portrait' });
             doc.addImage(canvas.toDataURL('image/jpeg', 0.92), 'JPEG', 0, 0, mmW, mmH);
 
             var bodyRect = document.body.getBoundingClientRect();
@@ -481,20 +502,32 @@
             });
 
             document.body.classList.remove('pdf-capture');
+            restoreIframes();
+            updateSectionTitleLines();
 
             document.querySelectorAll('.card.open').forEach(function(c) {
                 if (!openedBefore.has(c)) c.classList.remove('open');
             });
 
-            doc.save(document.querySelector('.profile__name').textContent.trim() + ' - визитка.pdf');
+            var now = new Date();
+            var pad2 = function(n) { return n < 10 ? '0' + n : '' + n; };
+            var dateStr = pad2(now.getDate()) + '.' + pad2(now.getMonth() + 1) + '.' + String(now.getFullYear()).slice(-2);
+            doc.save(document.querySelector('.profile__name').textContent.trim() + ' - визитка ' + dateStr + '.pdf');
 
             btn.textContent = oldLabel;
             btn.disabled = false;
         }).catch(function(err) {
             document.body.classList.remove('pdf-capture');
+            restoreIframes();
+            updateSectionTitleLines();
             btn.textContent = oldLabel;
             btn.disabled = false;
-            alert('Не удалось создать PDF: ' + err);
+            var msg = String((err && err.message) || err);
+            if (msg.indexOf('tainted') !== -1 || msg.indexOf('SecurityError') !== -1) {
+                alert('Не удалось создать PDF: браузер заблокировал картинки при открытии файла напрямую. Запустите визитку через start-server.bat или откройте на хостинге.');
+            } else {
+                alert('Не удалось создать PDF: ' + msg);
+            }
         });
     }
 
@@ -531,6 +564,8 @@
 </script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+<script src="color-panel.js?v=20261219-22"></script>
 
 </body>
 </html>
